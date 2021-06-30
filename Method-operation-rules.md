@@ -1,7 +1,9 @@
 # 1. Issueのリリース方法
 **(0) 役割**  
-- コントリビューター: 課題を認識してフィードバックや質問を通してIssue化したり、個別のIssueに対応したりします。  
-- 事務局: Issueのファシリテーション・トリアージと、リリース管理を担います。事務局メンバーは、[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)です。  
+- **コントリビューター**: 課題を認識してフィードバックや質問を通してIssue化したり、個別のIssueに対応したりします。  
+[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)や[@nanamikagwa](https://github.com/nanamikagwa)が代表的なコントリビューターですが、誰もが自由にコントリビューターとして[参加](https://projectsprint.org/contributing.html)することができます。
+- **事務局**: Issueのファシリテーション・トリアージと、リリース管理を担います。  
+事務局メンバーは、[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)です。  
 
 **(1) Issueの起票**  
 課題を認識したコントリビューターが、Issueの作成を行います。[Issue一覧](https://github.com/copilot-jp/project-sprint/issues)右上にあるNew Issueボタンから新しいIssueを作成し、タイトルと本文を記載します。  
@@ -18,13 +20,13 @@ Issueが作成された後、事務局がIssueを確認し、そのIssueに対�
 事務局は、週次定例Meet Upで、その週に上がった新規のIssueをレビューします。その場で、既存のIssueに新規のIssueを加えて優先度付けを行い、決定された優先度をProject Boardに反映させます。  
 
 **(4) 個別のIssueへの対応**  
-コントリビューターは、個々のIssueの対応を非同期で進めます。各コントリビューターは、自身が起票者となったIssueを中心に、全Issueに関し議論に積極的に参加します。  
-事務局は、進行が滞っているIssueのファシリテーションを行ったり、自ら修正案を提案したりします。この対応は、Project Boardの"In Progress"にあるIssueのうち、優先度の高いものから実施します。  
+コントリビューターは、個々のIssueの対応を非同期で進めます。各コントリビューターは、自身が起票者となったIssueを中心に、全Issueに関し積極的に議論に参加します。  
+事務局は、進行が滞っているIssueのファシリテーションを行ったり、自ら修正案を提案したりします。事務局はこの対応を、Project Boardの"Prioritized"の上位にあるIssueから実施します。  
 Contributorは全Issueのいずれに関し進行や会話を行っても構いませんが、事務局はあくまで優先順位に従って対応します。  
 
 **(5) Issueのクローズ**  
-Issueへの対応が完了したら、Issueをクローズします。  
-Issueのクローズは、原則として起票者が行います。ただし、会話に参加した人が多くなった場合や、対応内容が複雑になった場合に関しては、起票者の確認を経て、事務局がIssueのクローズを行います。
+起票者は、Issueへの対応が完了したらIssueをクローズし、Project Boardの"Done"へ移動させます。  
+Issueのクローズは、原則として起票者が行います。ただし、多くの人が会話に参加したり対応内容が複雑になったりした場合は、クローズの前に事務局がファシリテーションを行うこともあります。
 
 **(6) リリース内容の確認**  
 事務局は、隔回の週次定例Meet Upで、過去2週間のうちにクローズされたIssueを確認し、リリース内容の範囲を確定します。次回のリリースの日程を決め、当該リリース日に、確認したIssueをすべてリリースします。  
@@ -79,14 +81,14 @@ Pull Requestの命名ルール：yyyy-mm-dd-release
 # 4. バージョン管理ルール
 ## 4.1. CODE
 **メジャーアップデート**   
+- メソッドに大幅な修正や方向性の変更があった場合
+
+**マイナーアップデート**  
 - ディレクトリ構造の変更  
 - ディレクトリ名の変更  
 - 新規URLの追加  
 - 既存URLの削除  
-- 各ドキュメント内の第二見出しレベルの見出し名の変更や構成変更を伴うような修正    
-
-**マイナーアップデート**  
-- 各ドキュメント内の第三見出し・第四見出しレベルの見出し名の変更や構成変更をを伴うような修正  
+- 各ドキュメント内の第二・第三・第四見出しレベルの見出し名の変更や構成変更を伴うような修正   
 
 **パッチ**  
 - マイナーアップデート以下リビジョン以上の修正  
