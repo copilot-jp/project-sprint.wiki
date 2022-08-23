@@ -1,7 +1,23 @@
-# 1. Issueのリリース方法
+# 1. はじめに
+Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENCE.md)で提供されるオープンなメソッドで、コントリビューターと呼ばれる有志のユーザーによって定義 / 改善を繰り返してかたちづくられています。このページでは、Project Sprint プロジェクト ならびにこの [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) の運用ルールについてご案内します。このリポジトリをご覧になるとき、Project Sprintに関する疑問や意見を伝えたいとき、そしてコントリビューターとして参加するときにぜひご参照ください。
+
+Project Sprintは事務局メンバーとして[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)がおり、さらに[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)や[@nanamikagwa](https://github.com/nanamikagwa)が現在Project Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくだされば、Project Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
+
+# 2. IssuesとDiscussions
+[Issues](https://github.com/copilot-jp/project-sprint/issues)には、Project Sprintの記述に反映されるべき課題がIssueとして並んでいます。Issueとして成立するためには、IssueのAssigneeが当該Issueを読めば自身のアクションを開始できる程度に情報が整理されている必要があります。従って、それぞれのIssueでは、課題認識の経緯や問題意識、Project Sprintの記述に落とし込む際の参考となる調査や議論の結果等の必要情報ができる限り見やすく整理された形で記載されていなくてはなりません。
+
+[Discussions](https://github.com/copilot-jp/project-sprint/discussions)は気軽で自由なコミュニケーションの場です。主に次の３つのカテゴリーが活用されています。
+- [Development](https://github.com/copilot-jp/project-sprint/discussions/categories/development)：近い将来にIssueとして対応していきたいトピックに関する議論が行われます。
+- [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデアが投稿されます。
+- [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問やテンションが投稿されます。
+それぞれのDiscussionにおいて十分な議論や情報の整理が行われ、IssueとしてProject Sprintへの記述に取り掛かれる状態になったら、事務局メンバーが対応するIssueを作成します。
+
+Project Sprintに関して質問や意見がおありの際には、基本的にDiscussionsに投稿いただくとよいでしょう。投稿後事務局がフィードバックをお返しし、必要に応じて投稿者と会話をしながら、Issue化が必要かどうかを検討します。Project Sprint
+
+# Issueのリリース方法
 **(0) 役割**  
-- **コントリビューター**: 課題を認識し、フィードバックや質問を通してIssue化したり、個別のIssueに対応したりします。 [@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)や[@nanamikagwa](https://github.com/nanamikagwa)が、メソッドチームに所属するコントリビューターですが、誰もが自由にコントリビューターとして[参加](https://projectsprint.org/contributing.html)することができます。
-- **事務局**: Issueのファシリテーション・トリアージと、リリース管理を担います。事務局メンバーは、[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)です。  
+- **コントリビューター**: 
+- **事務局**: Issueのファシリテーション・トリアージと、リリース管理を担います。
 
 **(1) Issueの起票**  
 Project Sprintのウェブサイトに課題や改善点を見つけたり、意見を持ったりしたコントリビューターが、Issueの作成を行います。[Issue一覧](https://github.com/copilot-jp/project-sprint/issues)右上にあるNew Issueボタンから新しいIssueを作成し、タイトルと本文を記載します。  
