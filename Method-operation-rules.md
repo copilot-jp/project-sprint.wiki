@@ -1,7 +1,7 @@
 # 1. はじめに
 Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENCE.md)で提供されるオープンなメソッドで、コントリビューターと呼ばれる有志のユーザーによって定義 / 改善を繰り返してかたちづくられています。このページでは、Project Sprint プロジェクト ならびにこの [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) の運用ルールについてご案内します。このリポジトリをご覧になるとき、Project Sprintに関する疑問や意見を伝えたいとき、そしてコントリビューターとして参加するときにぜひご参照ください。
 
-Project Sprintには事務局メンバーとして[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)がおり、さらに[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)や[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
+Project Sprintにはメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がおり、さらに[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
 
 ◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT.md) / [English](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT_en.md)
 
