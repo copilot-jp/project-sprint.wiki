@@ -1,9 +1,7 @@
 # 1. はじめに
 このページでは、Project Sprint プロジェクト ならびにこの [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) の運用ルールについてご案内します。このリポジトリをご覧になるとき、Project Sprintに関する疑問や意見を伝えたいとき、そしてコントリビューターとして参加するときにぜひご参照ください。
 
-Project Sprintには、プロジェクトの方向性やProject Sprintの構築に責任を持つメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がいます。さらに、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
-
-◆[コントリビューターとしての参加の方法](https://github.com/copilot-jp/project-sprint/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%8F%82%E5%8A%A0%E3%81%AE%E6%96%B9%E6%B3%95)
+Project Sprintには、プロジェクトの方向性やProject Sprintの構築に責任を持つメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がいます。さらに、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます（詳しくは[こちら](https://github.com/copilot-jp/project-sprint/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%8F%82%E5%8A%A0%E3%81%AE%E6%96%B9%E6%B3%95)）。
 
 ◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT.md) / [English](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT_en.md)
 
