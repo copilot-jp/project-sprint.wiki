@@ -3,7 +3,7 @@ Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/
 
 Project Sprintには事務局メンバーとして[@motoi](https://github.com/motoi) 、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@KokoroKagawa](https://github.com/KokoroKagawa)がおり、さらに[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)や[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
 
-◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/codeofconduct) / [English](https://github.com/copilot-jp/project-sprint/blob/master/codeofconduct_en.md)
+◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT.md) / [English](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT_en.md)
 
 # 2. 参加方法
 GitHub上で、このリポジトリに関するあらゆることを自由に議論したり相談したりすることができます。
