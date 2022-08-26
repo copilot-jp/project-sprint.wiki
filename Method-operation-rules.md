@@ -1,7 +1,7 @@
 # 1. はじめに
 Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENCE.md)で提供されるオープンなメソッドで、コントリビューターと呼ばれる有志のユーザーによって定義 / 改善を繰り返してかたちづくられています。このページでは、Project Sprint プロジェクト ならびにこの [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) の運用ルールについてご案内します。このリポジトリをご覧になるとき、Project Sprintに関する疑問や意見を伝えたいとき、そしてコントリビューターとして参加するときにぜひご参照ください。
 
-Project Sprintにはメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がおり、さらに[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
+Project Sprintには、プロジェクトの方向性やProject Sprintの構築に責任を持つメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がいます。さらに、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます。
 
 ◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT.md) / [English](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT_en.md)
 
@@ -16,7 +16,7 @@ GitHub上で、このリポジトリに関するあらゆることを自由に�
 - [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデアが投稿されます。
 - [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問やテンションが投稿されます。  
 
-それぞれのDiscussionにおいて十分な議論や情報の整理が行われ、IssueとしてProject Sprintへの記述に取り掛かれる状態になったら、事務局内のコントリビューターが対応するIssueを起票します。その後のIssueのファシリテーション・トリアージとリリース管理も事務局が担います。なお、タイポの発見等議論の余地のない指摘に関しては、Discussionを経由せずに直接Issueを起票いただいても構いません。
+それぞれのDiscussionにおいて十分な議論や情報の整理が行われ、IssueとしてProject Sprintへの記述に取り掛かれる状態になったら、対応するIssueが起票されます。Issueの起票は誰が行っても構いませんが、不明点や不安がある場合にはメンテナーがサポートします。その後のIssueのファシリテーション・トリアージとリリース管理もメンテナーが担います。なお、タイポの発見等議論の余地のない指摘に関しては、Discussionを経由せずに直接Issueを起票いただいても構いません。
 
 ## 2.2 Issues
 [Issues](https://github.com/copilot-jp/project-sprint/issues)には、Project Sprintの記述に反映されるべき課題がIssueとして並んでいます。Issueの作成からリリースまでの流れは、[次の項目](https://github.com/copilot-jp/project-sprint/wiki/Method-operation-rules#3-issue%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%8B%E3%82%89%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%BE%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C)でご案内します。
@@ -30,20 +30,20 @@ Pull Requestが作成されると、コントリビューターの中のレビ�
 
 # 3. Issueの作成からリリースまでの流れ
 **(1) Issueの作成**  
-- Project Sprintに課題や改善点を見つけたり意見を持ったりしたコントリビューターや、Discussionでの議論を取りまとめた事務局内のコントリビューターが、Issueの起票を行います。[Issue一覧](https://github.com/copilot-jp/project-sprint/issues)右上にあるNew Issueボタンから新しいIssueを作成し、タイトルと本文を記載します。Assignees、Labels、Projects、Milestoneといった項目は、事務局やIssueの対応担当者によって設定されるため、記入の必要はありません。 
+- Project Sprintに課題や改善点を見つけたり意見を持ったりしたメンテナーやコントリビューターがIssueの起票を行います。[Issue一覧](https://github.com/copilot-jp/project-sprint/issues)右上にあるNew Issueボタンから新しいIssueを作成し、タイトルと本文を記載します。Assignees、Labels、Projects、Milestoneといった項目は、メンテナーやIssueの対応担当者によって設定されるため、記入の必要はありません。 
 
 **(2) Issue確認・課題の明確化**  
-Issueが作成された後、事務局は必要に応じてIssueのファシリテーションやトリアージを行い、以下ができるようになる程度まで議題を明確化します。必要に応じて、課題を二つ以上のIssueに分割することもあります。    
+Issueが作成された後、メンテナーは必要に応じてIssueのファシリテーションやトリアージを行い、以下ができるようになる程度まで議題を明確化します。必要に応じて、課題を二つ以上のIssueに分割することもあります。    
 　a) FeedbackかQuestionかのラベルを付ける。  
 　b) メソッド（CODE）の内容に関するものかそれ以外かを判別し、それぞれ対応するProject Boardに振り分ける。  
 　c) 何が達成されたらそのIssueがクローズできるかが分かる。  
-事務局は、このIssue確認を週次で実施し、週次定例Meet Up時までに、すべてのIssueの議題を明確にしておきます。課題や論点が不明確な場合、作成者にIssueをアサインして明確化を依頼したり、別途Discussionを作成して議論をしたりすることもあります。
+メンテナーは、このIssue確認を週次で実施し、週次定例Meet Up時までに、すべてのIssueの議題を明確にしておきます。課題や論点が不明確な場合、作成者にIssueをアサインして明確化を依頼したり、別途Discussionを作成して議論をしたりすることもあります。
 
 **(3) Issueの優先度付け**  
-事務局は、週次定例Meet Upで、その週に上がった新規のIssueをレビューします。その場で、既存のIssueに新規のIssueを加えて優先度付けを行い、決定された優先度をProject Boardに反映させます。  
+メンテナーは、週次定例Meet Upで、その週に上がった新規のIssueをレビューします。その場で、既存のIssueに新規のIssueを加えて優先度付けを行い、決定された優先度をProject Boardに反映させます。  
 
 **(4) 個別のIssueへの対応**  
-事務局は、それぞれのIssueについて進行方法や対応すべき期日を検討した上で適切なコントリビューターにアサインします。基本的に[@KokoroKagawa](https://github.com/KokoroKagawa)がAssigneesとして必要に応じて起票者と会話しながら対応し、[@motoi](https://github.com/motoi)のレビューを経て対応完了とします。
+メンテナーは、それぞれのIssueについて進行方法や対応すべき期日を検討した上で適切なコントリビューターにアサインします。基本的に[@KokoroKagawa](https://github.com/KokoroKagawa)がAssigneesとして必要に応じて起票者と会話しながら対応し、[@motoi](https://github.com/motoi)のレビューを経て対応完了とします。
 
 Issueには、おおむね次の2パターンがあります。
 
@@ -56,19 +56,19 @@ Project Sprintの文面やウェブサイトそのもの（デザインやリン
 起票者は、コントリビューターからの依頼やアサインに応じて、適切な修正箇所を話し合ったり、文面を作成するために必要な資料や具体例を準備したりします。Issueのアサインを譲られた場合、実作業に入る段階でコントリビューターにアサインを戻します。  
 
 コントリビューターは、個々のIssueの対応を基本的に非同期で進めます。各コントリビューターは、自身が作成者となったIssueを中心に、全Issueに関し積極的に議論に参加します。他のコントリビューターに意見やレビューを求める場合は、メンションをつけてアサインを譲ります。一つのIssueにつき、'Assignees'は必ず一人となるようにします。  
-事務局は、進行が滞っているIssueのファシリテーションを行ったり、自ら修正案を提案したりします。事務局はこの対応を、Project Boardの"Prioritized"の上位にあるIssueから実施します。  
-コントリビューターは全Issueのいずれに関し進行や会話を行っても構いませんが、事務局はあくまで優先順位に従って対応します。  
+メンテナーは、進行が滞っているIssueのファシリテーションを行ったり、自ら修正案を提案したりします。メンテナーはこの対応を、Project Boardの"Prioritized"の上位にあるIssueから実施します。  
+コントリビューターは全Issueのいずれに関し進行や会話を行っても構いませんが、メンテナーはあくまで優先順位に従って対応します。  
 
 **(5) Issueのクローズ**  
 Issueの対応が完了したら、原則として対応を担当したコントリビューターがIssueをクローズし、Project Boardの"Done"へ移動させます。  
-ただし、多くの人が会話に参加したり対応内容が複雑になったりした場合は、クローズの前に事務局がファシリテーションを行うこともあります。
+ただし、多くの人が会話に参加したり対応内容が複雑になったりした場合は、クローズの前にメンテナーがファシリテーションを行うこともあります。
 
 **(6) リリース内容の確認**  
-事務局は、メジャーアップデートまたはマイナーアップデートに該当するIssueの対応が完了したタイミングで、関連するIssueや前回のリリース以降にクローズまたは対応完了されたIssueを確認し、リリース内容の範囲を確定します。次回のリリースの日程を決め、当該リリース日に、確認したIssueをすべてリリースします。  
+メンテナーは、メジャーアップデートまたはマイナーアップデートに該当するIssueの対応が完了したタイミングで、関連するIssueや前回のリリース以降にクローズまたは対応完了されたIssueを確認し、リリース内容の範囲を確定します。次回のリリースの日程を決め、当該リリース日に、確認したIssueをすべてリリースします。  
 頻回のリリースで混乱を招くのを避けるため、パッチ及びリビジョンにあたるIssueのみでリリースを行うことは基本的に避けます。
 
 **(7) リリース**  
-事務局は、前回のリリース時に、今回のリリースの管理用ブランチと、その管理用ブランチをMasterにマージするためのPull Requestを、[予め作成](https://github.com/copilot-jp/project-sprint/wiki/Method-operation-rules#12-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86%E7%94%A8%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E4%BD%9C%E6%88%90)しておきます。一度のリリースに際して複数の完了済みIssueがある場合は、それぞれのIssueに対応する複数のブランチを、一つのPull Requestにまとめます。リリース作業時には、Pull Request名の冒頭の[WIP]を消去します。リリース範囲や規模に応じてバージョンを決め、リリースノートを作成して、Pull Requestを実施します。リリースノートの作成のために個別のブランチを作成する必要はなく、今回のリリースで対応されるいずれかのIssueのためのブランチの中で作業をします。  
+メンテナーは、前回のリリース時に、今回のリリースの管理用ブランチと、その管理用ブランチをMasterにマージするためのPull Requestを、[予め作成](https://github.com/copilot-jp/project-sprint/wiki/Method-operation-rules#12-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86%E7%94%A8%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E4%BD%9C%E6%88%90)しておきます。一度のリリースに際して複数の完了済みIssueがある場合は、それぞれのIssueに対応する複数のブランチを、一つのPull Requestにまとめます。リリース作業時には、Pull Request名の冒頭の[WIP]を消去します。リリース範囲や規模に応じてバージョンを決め、リリースノートを作成して、Pull Requestを実施します。リリースノートの作成のために個別のブランチを作成する必要はなく、今回のリリースで対応されるいずれかのIssueのためのブランチの中で作業をします。  
 変更箇所は[リリースノート](https://projectsprint.org/releasenotes.html)及び[Releases](https://github.com/copilot-jp/project-sprint/releases)に記載されます。  
 
 # 4. ブランチルール
