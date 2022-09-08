@@ -1,7 +1,7 @@
 # 1. はじめに
 このページでは、Project Sprint プロジェクト ならびにこの [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) の運用ルールについてご案内します。このリポジトリをご覧になるとき、Project Sprintに関する疑問や意見を伝えたいとき、そしてコントリビューターとして参加するときにぜひご参照ください。
 
-Project Sprintには、プロジェクトの方向性やProject Sprintの構築に責任を持つメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がいます。さらに、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます。Project Sprintの内容への疑問や課題認識のフィードバックはもちろんのこと、たとえばタイポのご指摘ひとつでもお寄せくださるだけで、あなたはProject Sprintの進化や発展に貢献してくださるコントリビューターの一員として歓迎されます（詳しくは[こちら](https://github.com/copilot-jp/project-sprint/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%8F%82%E5%8A%A0%E3%81%AE%E6%96%B9%E6%B3%95)）。
+Project Sprintには、プロジェクトの方向性やProject Sprintの構築に責任を持つメンテナーとして[@motoi](https://github.com/motoi) と[@KokoroKagawa](https://github.com/KokoroKagawa)がいます。さらに、[@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)がProject Sprint の思想に共感し、コントリビューターとしてメソッドのアップデートに貢献してくれています。Project Sprintに興味をお持ちの方は、誰もが自由にコントリビューターとして参加することができます（詳しくは[こちら](https://github.com/copilot-jp/project-sprint/wiki/HOME/#3-あなたもproject-sprintづくりに参加してみませんか)）。
 
 ◆コントリビューター規範（Code of Conduct）　[Japanese](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT.md) / [English](https://github.com/copilot-jp/project-sprint/blob/master/CODE_OF_CONDUCT_en.md)
 
@@ -12,9 +12,9 @@ GitHub上で、このリポジトリに関するあらゆることを自由に�
 [Discussions](https://github.com/copilot-jp/project-sprint/discussions)は気軽で自由なコミュニケーションの場です。Project Sprintに関して質問や意見がおありの際には、基本的にDiscussionsに投稿いただくとよいでしょう。Project Sprintの記述に関することやデザイン・リンク構造等が主なトピックになりますが、こうした内容に限らず自由にDiscussionを作成することができます。漠然とした意見や感想から会話が広がり、議論や課題認識が生まれることも多くありますので、些細なことでもぜひ投稿してみてください。
 
 主に次の３つのカテゴリーが活用されています。
-- [Development](https://github.com/copilot-jp/project-sprint/discussions/categories/development)：近い将来にIssueとして対応していきたいトピックに関する議論が行われます。
-- [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデアが投稿されます。
-- [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問やテンションが投稿されます。  
+- [Development](https://github.com/copilot-jp/project-sprint/discussions/categories/development)：近い将来にIssueとしてProject Sprintの記述に盛り込んでいきたいトピックに関する議論が行われます。
+- [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデア、共感や違和感などの気づきが投稿されます。
+- [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問や質問が投稿されます。  
 
 それぞれのDiscussionにおいて十分な議論や情報の整理が行われ、IssueとしてProject Sprintへの記述に取り掛かれる状態になったら、対応するIssueが起票されます。Issueの起票は誰が行っても構いませんが、不明点や不安がある場合にはメンテナーがサポートします。その後のIssueのファシリテーション・トリアージとリリース管理もメンテナーが担います。なお、タイポの発見等議論の余地のない指摘に関しては、Discussionを経由せずに直接Issueを起票いただいても構いません。
 
@@ -76,8 +76,7 @@ Issueの対応が完了したら、原則として対応を担当したコント
 ブランチには、以下の2種類があります。  
   
 - **リリース管理用のブランチ**  
-命名ルール：vX.Y.Z  
-※X=メジャーアップデート、Y=マイナーアップデート、Z=パッチ及びリビジョン  
+命名ルール：Month-YYYY  
   
 - **各Issueに紐づいたブランチ**  
 命名ルール：issueNo  
@@ -89,8 +88,7 @@ Issueの対応が完了したら、原則として対応を担当したコント
 各回のリリース後、次回リリースに向けて、まず以下2点を行います。  
   
 - **Master から、次回リリース用の管理ブランチを作成する**  
-管理ブランチの命名ルール：vX.Y.Z  
-※X=メジャーアップデート、Y=マイナーアップデート、Z=パッチ及びリビジョン  
+命名ルール：Month-YYYY    
   
 - **管理ブランチをMasterにマージするためのPull Requestを作成する**  
 Pull Requestの命名ルール：vX.Y.Z  
@@ -99,6 +97,8 @@ Pull Requestの命名ルール：vX.Y.Z
 例：[WIP] v2.1.0  
 
 # 5. バージョン管理ルール
+※X=メジャーアップデート、Y=マイナーアップデート、Z=パッチ及びリビジョン  
+
 **メジャーアップデート**   
 - メソッドに大幅な修正や方向性の変更があった場合
 
