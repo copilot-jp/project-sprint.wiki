@@ -14,6 +14,7 @@ Discussionsは、気軽で自由なコミュニケーションの場です。内
 主に次の３つのカテゴリーが活用されています。
 
 - [Development](https://github.com/copilot-jp/project-sprint/discussions/categories/development)：近い将来にIssueとしてProject Sprintの記述に盛り込んでいきたいトピックに関する議論が行われます。
+- [General](https://github.com/copilot-jp/project-sprint/discussions/categories/general)：みなさんからの意見やコメントを募集したいトピックが掲載されています。
 - [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデア、共感や違和感などの気づきが投稿されます。
 - [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問や質問が投稿されます。
 
