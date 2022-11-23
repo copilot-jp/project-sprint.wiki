@@ -18,7 +18,7 @@ Discussionsは、気軽で自由なコミュニケーションの場です。内
 - [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデア、共感や違和感などの気づきが投稿されます。
 - [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問や質問が投稿されます。
 
-事務局では、以下のようなフィードバック観点を想定していますが、もちろん他の観点からのご意見も歓迎です。
+以下のようなフィードバック観点を想定していますが、もちろん他の観点からのご意見も歓迎です。
 |  読者  |  読み方  |  フィードバック観点  |
 | ---- | ---- | ---- |
 |  プロジェクトマネジメントの経験<br>Project Sprintの実践経験<br>ともに**あり**  |  ご自身の実践経験とProject Sprintの記述のギャップの確認 | **実践知の還元**（Project Sprintを実践してみて良かった点・うまくいかなかった点）<BR>**新たな理論の提案**（Project Sprintが取り込むべき考え方やまだ記述されていない論点）<BR>**記述の拡充依頼**（実践においていつも悩むポイントなど追記や充実を期待する点）<BR>**利用に関するお問い合わせ**（Project Sprintの導入や活用に関する疑問・質問） |
