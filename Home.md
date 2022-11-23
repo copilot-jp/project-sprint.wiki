@@ -7,7 +7,7 @@
 Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENCE.md)で提供されるオープンなメソッドで、有志のメンバーたちによる定義 / 改善を繰り返してかたちづくられています。Project Sprint プロジェクト ならびに [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) では、Project Sprint の思想に共感し、アップデートに貢献してくれる仲間を募集しています。
 
 # 2. 質問や意見はこちらへ
-疑問点や不明点についてのご質問、共感や違和感などのご意見は、[Discussions](https://github.com/copilot-jp/project-sprint/discussions)にお寄せください。
+疑問点や不明点についてのご質問、共感や違和感などのご意見、その他フィードバックは、[Discussions](https://github.com/copilot-jp/project-sprint/discussions)にお寄せください。
 
 Discussionsは、気軽で自由なコミュニケーションの場です。内容を問わず、自由にDiscussionを作成することができます。漠然とした意見や感想から会話が広がり、議論や課題認識が生まれることも多くありますので、些細なことでもぜひ投稿してみてください。
 
@@ -17,6 +17,12 @@ Discussionsは、気軽で自由なコミュニケーションの場です。内
 - [General](https://github.com/copilot-jp/project-sprint/discussions/categories/general)：みなさんからの意見やコメントを広く募集したいトピックが掲載されています。
 - [Ideas](https://github.com/copilot-jp/project-sprint/discussions/categories/ideas)：Project Sprintをよりよくするための様々なアイデア、共感や違和感などの気づきが投稿されます。
 - [Q&A](https://github.com/copilot-jp/project-sprint/discussions/categories/q-a)：Project Sprintに関する素朴な疑問や質問が投稿されます。
+
+事務局では、以下のようなフィードバック観点を想定していますが、もちろん他の観点からのご意見も歓迎です。
+|  読者  |  読み方  |  フィードバック観点  |
+| ---- | ---- | ---- |
+|  プロジェクトマネジメントの経験<br>Project Sprintの実践経験<br>ともに**あり**  |  ご自身の実践経験とProject Sprintの記述のギャップの確認 | **実践知の還元**（Project Sprintを実践してみて良かった点・うまくいかなかった点）<BR>**新たな理論の提案**（Project Sprintが取り込むべき考え方やまだ記述されていない論点）<BR>**記述の拡充依頼**（実践においていつも悩むポイントなど追記や充実を期待する点）<BR>**利用に関するお問い合わせ**（Project Sprintの導入や活用に関する疑問・質問） |
+|  プロジェクトマネジメントの経験**あり**<br>Project Sprintの実践経験**なし**  |  Project Sprintの核となる行動規範や価値観の把握<BR>Project Sprintの特徴や利点の理解  | **Project Sprintに対する共感・違和感**<BR>**理解しにくかった箇所の指摘**<BR>**利用に関するお問い合わせ**（Project Sprintの導入や活用に関する疑問・質問） |
 
 # 3. あなたもProject Sprintづくりに参加してみませんか
 プロジェクトを推進するための実践的な方法論やプロジェクトチームのあり方に興味がある方、プロジェクト推進に関するご自身の経験や知識を何らかの形で役立てたいと考えてくださる方を広く歓迎します。  
