@@ -37,7 +37,7 @@ Discussionsは、気軽で自由なコミュニケーションの場です。内
 
 Project SprintはGitHubを使用してアップデートされていますが、ご参加いただくにあたり、GitHubの使用に習熟している必要はありません。GitHubの使用方法やカルチャーがよくわからず発言しにくいという方は、まずは[Discussions](https://github.com/copilot-jp/project-sprint/discussions)で日々行われている議論や[Issues](https://github.com/copilot-jp/project-sprint/issues)の内容を眺めてみてください。疑問点や気づいたことなどがあれば、ぜひ[Discussions](https://github.com/copilot-jp/project-sprint/discussions)に投稿をお願いします。必要に応じてメンバーがサポートしたりフィードバックをお返ししたりします。もちろん、存分にGitHubを使いこなしているかたもお待ちしています！
 
-このリポジトリの運用ルールの詳細については、[Operation Rules](https://github.com/copilot-jp/project-sprint/wiki/Method-operation-rules)をご覧ください。
+このリポジトリの運用ルールの詳細については、[Operation Rules](https://github.com/copilot-jp/project-sprint/wiki/Operation-Rules)をご覧ください。
 
 # 4. 参加中のメンバー
 ## 4.1 メンテナー
@@ -48,4 +48,8 @@ Project SprintはGitHubを使用してアップデートされていますが、
 ## 4.2 コントリビューター
 [@Satoshi-Matsumoto](https://github.com/Satoshi-Matsumoto) 、[@yoneyama-tomohiro](https://github.com/yoneyama-tomohiro)、[@nanamikagwa](https://github.com/nanamikagwa)  
 
-Project Sprint の思想に共感し、このリポジトリに関する議論に参加してくれている仲間たちです。Project Sprintを実際のプロジェクトに応用してみて得られた実践知を還元したり、Project Sprintが取り込むべき考え方を紹介したり、Project Sprintの記述や英訳を手伝ったり、さまざまな方法でProject Sprintのアップデートに貢献してくれています。
+Project Sprint の思想に共感し、このリポジトリに関する議論に参加してくれている仲間たちです。Project Sprintを実際のプロジェクトに応用してみて得られた実践知を還元したり、Project Sprint が取り込むべき考え方を紹介したり、Project Sprint の記述や英訳を手伝ったり、さまざまな方法でProject Sprint のアップデートに貢献してくれています。
+
+[PROJECT SPRINT QUEST](https://quest.projectsprint.org/)
+
+プロジェクトを推進するための実践的な方法論やプロジェクトチームのあり方を研究するコミュニティです。主に[@kukuchiharuma](https://github.com/kikuchiharuma)や[@shotaro9yagi](https://github.com/shotaro8yagi)が、それぞれの研究領域における知見を活かして、Project Sprint にアドバイスや気づきを与えてくれています。
