@@ -4,7 +4,7 @@
 - Project Sprintに対してご意見・ご興味をお持ちのとき
 - Project Sprintを一緒につくってみたいと思われたとき
 
-Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENCE.md)で提供されるオープンなメソッドで、有志のメンバーたちによる定義 / 改善を繰り返してかたちづくられています。Project Sprint プロジェクト ならびに [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) では、Project Sprint の思想に共感し、アップデートに貢献してくれる仲間を募集しています。
+Project Sprintは、[CC BY-SA 4.0ライセンス](https://github.com/copilot-jp/project-sprint/blob/master/LICENSE.md)で提供されるオープンなメソッドで、有志のメンバーたちによる定義 / 改善を繰り返してかたちづくられています。Project Sprint プロジェクト ならびに [GitHubリポジトリ](https://github.com/copilot-jp/project-sprint/tree/master) では、Project Sprint の思想に共感し、アップデートに貢献してくれる仲間を募集しています。
 
 # 2. 質問や意見はこちらへ
 疑問点や不明点についてのご質問、共感や違和感などのご意見、その他フィードバックは、[Discussions](https://github.com/copilot-jp/project-sprint/discussions)にお寄せください。
